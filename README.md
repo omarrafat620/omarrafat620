@@ -1,16 +1,65 @@
-## Hi there 👋
+## Hi 👋, I'm Omar Ahmed
 
-<!--
-**omarrafat620/omarrafat620** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student | 🤖 Aspiring AI Engineer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 About Me
+
+I am a Computer Science student with a strong foundation in programming, data structures, and databases.  
+Currently focusing on **Artificial Intelligence, Machine Learning, and Deep Learning**.
+
+I enjoy building projects, learning new technologies, and applying AI to solve real-world problems.
+
+---
+
+### 🛠️ Skills & Technologies
+
+- 🐍 Python
+- ☕ Java
+- 🤖 Machine Learning (Basics)
+- 🧠 Deep Learning (Learning Phase)
+- 📊 Data Analysis (Pandas, NumPy)
+- 🌐 Web Development (Basics)
+- 🗄️ SQL & Databases
+- ⚙️ Data Structures & Algorithms
+- 🐧 Linux
+- 🔧 Git & GitHub
+- 💻 VS Code
+
+---
+
+### 🎯 Goals
+
+- Become an **AI Engineer 🤖**
+- Build real-world AI/ML projects
+- Strengthen problem-solving & DSA skills
+- Work on impactful machine learning systems
+
+---
+
+### 📚 Currently Learning
+
+- Machine Learning fundamentals
+- Deep Learning concepts
+- Data preprocessing & model building
+
+---
+
+### 💡 Interests
+
+- Artificial Intelligence 🤖  
+- Problem Solving 🧩  
+- Software Development 💻  
+- Data Science 📊  
+
+---
+
+### 📫 Connect with me
+
+- GitHub: (your GitHub profile link)
+- LinkedIn: (your LinkedIn link)
+
+---
+
+⭐ “Always learning, always improving.”
