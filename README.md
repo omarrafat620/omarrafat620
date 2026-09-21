@@ -17,7 +17,7 @@ I enjoy building projects, learning new technologies, and applying AI to solve r
 
 - 🐍 Python
 - ☕ Java
-- 🤖 Machine Learning (Basics)
+- 🤖 Machine Learning 
 - 🧠 Deep Learning (Learning Phase)
 - 📊 Data Analysis (Pandas, NumPy)
 - 🌐 Web Development (Basics)
